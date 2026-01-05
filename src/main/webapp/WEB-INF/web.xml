@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+	version="6.0">
+
+
+
+	<servlet>
+		<servlet-name>HelloServlet</servlet-name>
+		<servlet-class>com.demo.controller.HelloServlet</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>HelloServlet</servlet-name>
+		<url-pattern>/hello</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<servlet-name>DbPingServlet</servlet-name>
+		<servlet-class>com.demo.controller.DbPingServlet</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>DbPingServlet</servlet-name>
+		<url-pattern>/db-ping</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<servlet-name>CategoryTestServlet</servlet-name>
+		<servlet-class>com.demo.controller.category.CategoryTestServlet</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>CategoryTestServlet</servlet-name>
+		<url-pattern>/category-test</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>ProductTestServlet</servlet-name>
+		<servlet-class>com.demo.controller.product.ProductTestServlet</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>ProductTestServlet</servlet-name>
+		<url-pattern>/product-test</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<servlet-name>ProductSeedServlet</servlet-name>
+		<servlet-class>com.demo.controller.product.ProductSeedServlet</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>ProductSeedServlet</servlet-name>
+		<url-pattern>/product-seed</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>ProductListServlet</servlet-name>
+		<servlet-class>com.demo.controller.product.ProductListServlet</servlet-class>
+		<load-on-startup>1</load-on-startup>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>ProductListServlet</servlet-name>
+		<url-pattern>/products</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>ProductDetailServlet</servlet-name>
+		<servlet-class>com.demo.controller.product.ProductDetailServlet</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>ProductDetailServlet</servlet-name>
+		<url-pattern>/products/detail</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>ProductEditServlet</servlet-name>
+		<servlet-class>com.demo.controller.product.ProductEditServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ProductEditServlet</servlet-name>
+		<url-pattern>/products/edit</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>ProductDeleteServlet</servlet-name>
+		<servlet-class>com.demo.controller.product.ProductDeleteServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ProductDeleteServlet</servlet-name>
+		<url-pattern>/products/delete</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>ProductCreateServlet</servlet-name>
+		<servlet-class>com.demo.controller.product.ProductCreateServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ProductCreateServlet</servlet-name>
+		<url-pattern>/products/create</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>CategoryDetailServlet</servlet-name>
+		<servlet-class>com.demo.controller.category.CategoryDetailServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>CategoryDetailServlet</servlet-name>
+		<url-pattern>/admin/categories/products</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>AdminCategoryListServlet</servlet-name>
+		<servlet-class>com.demo.controller.category.AdminCategoryListServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>AdminCategoryListServlet</servlet-name>
+		<url-pattern>/admin/categories</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>AdminCategoryEditServlet</servlet-name>
+		<servlet-class>com.demo.controller.category.AdminCategoryEditServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>AdminCategoryEditServlet</servlet-name>
+		<url-pattern>/admin/categories/edit</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>AdminCategoryDeleteServlet</servlet-name>
+		<servlet-class>com.demo.controller.category.AdminCategoryDeleteServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>AdminCategoryDeleteServlet</servlet-name>
+		<url-pattern>/admin/categories/delete</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>AdminCategoryCreateServlet</servlet-name>
+		<servlet-class>com.demo.controller.category.AdminCategoryCreateServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>AdminCategoryCreateServlet</servlet-name>
+		<url-pattern>/admin/categories/create</url-pattern>
+	</servlet-mapping>
+
+	<!-- Register -->
+	<servlet>
+		<servlet-name>RegisterServlet</servlet-name>
+		<servlet-class>com.demo.controller.account.RegisterServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>RegisterServlet</servlet-name>
+		<url-pattern>/account/register</url-pattern>
+	</servlet-mapping>
+
+	<!-- Account settings -->
+	<servlet>
+		<servlet-name>AccountSettingsServlet</servlet-name>
+		<servlet-class>com.demo.controller.account.AccountSettingsServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>AccountSettingsServlet</servlet-name>
+		<url-pattern>/account/delete</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>LoginServlet</servlet-name>
+		<servlet-class>com.demo.controller.auth.LoginServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>LoginServlet</servlet-name>
+		<url-pattern>/login</url-pattern>
+	</servlet-mapping>
+
+	<!-- auth -->
+	<servlet>
+		<servlet-name>LogoutServlet</servlet-name>
+		<servlet-class>com.demo.controller.auth.LogoutServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>LogoutServlet</servlet-name>
+		<url-pattern>/logout</url-pattern>
+	</servlet-mapping>
+
+	<!-- cart -->
+	<servlet>
+		<servlet-name>CartViewServlet</servlet-name>
+		<servlet-class>com.demo.controller.cart.CartViewServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>CartViewServlet</servlet-name>
+		<url-pattern>/cart</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>CartAddServlet</servlet-name>
+		<servlet-class>com.demo.controller.cart.CartAddServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>CartAddServlet</servlet-name>
+		<url-pattern>/cart/add</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>CartUpdateQtyServlet</servlet-name>
+		<servlet-class>com.demo.controller.cart.CartUpdateQtyServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>CartUpdateQtyServlet</servlet-name>
+		<url-pattern>/cart/update-qty</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>CartRemoveItemServlet</servlet-name>
+		<servlet-class>com.demo.controller.cart.CartRemoveItemServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>CartRemoveItemServlet</servlet-name>
+		<url-pattern>/cart/remove-item</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>CartClearServlet</servlet-name>
+		<servlet-class>com.demo.controller.cart.CartClearServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>CartClearServlet</servlet-name>
+		<url-pattern>/cart/clear</url-pattern>
+	</servlet-mapping>
+
+
+	<!-- Orders -->
+	<servlet>
+		<servlet-name>PlaceOrderServlet</servlet-name>
+		<servlet-class>com.demo.controller.order.PlaceOrderServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>PlaceOrderServlet</servlet-name>
+		<url-pattern>/orders/place</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>OrderListServlet</servlet-name>
+		<servlet-class>com.demo.controller.order.OrderListServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>OrderListServlet</servlet-name>
+		<url-pattern>/orders</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>OrderDetailServlet</servlet-name>
+		<servlet-class>com.demo.controller.order.OrderDetailServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>OrderDetailServlet</servlet-name>
+		<url-pattern>/orders/detail</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>OrderSuccessServlet</servlet-name>
+		<servlet-class>com.demo.controller.order.OrderSuccessServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>OrderSuccessServlet</servlet-name>
+		<url-pattern>/orders/success</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>OrderCancelServlet</servlet-name>
+		<servlet-class>com.demo.controller.order.OrderCancelServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>OrderCancelServlet</servlet-name>
+		<url-pattern>/orders/cancel</url-pattern>
+	</servlet-mapping>
+
+
+
+	<!-- filter -->
+	<filter>
+		<filter-name>AuthFilter</filter-name>
+		<filter-class>com.demo.filter.AuthFilter</filter-class>
+	</filter>
+
+	<filter-mapping>
+		<filter-name>AuthFilter</filter-name>
+		<url-pattern>/admin/*</url-pattern>
+	</filter-mapping>
+
+	<filter-mapping>
+		<filter-name>AuthFilter</filter-name>
+		<url-pattern>/cart/*</url-pattern>
+	</filter-mapping>
+
+	<filter-mapping>
+		<filter-name>AuthFilter</filter-name>
+		<url-pattern>/orders/*</url-pattern>
+	</filter-mapping>
+
+	<filter-mapping>
+		<filter-name>AuthFilter</filter-name>
+		<url-pattern>/account/delete</url-pattern>
+	</filter-mapping>
+
+
+
+	<filter>
+		<filter-name>AdminFilter</filter-name>
+		<filter-class>com.demo.filter.AdminFilter</filter-class>
+	</filter>
+
+	<filter-mapping>
+		<filter-name>AdminFilter</filter-name>
+		<url-pattern>/admin/*</url-pattern>
+	</filter-mapping>
+
+	<filter>
+		<filter-name>OSIV</filter-name>
+		<filter-class>com.demo.filter.OpenSessionInViewFilter</filter-class>
+	</filter>
+	<filter-mapping>
+		<filter-name>OSIV</filter-name>
+		<url-pattern>/*</url-pattern>
+	</filter-mapping>
+
+
+
+
+	<error-page>
+		<error-code>400</error-code>
+		<location>/WEB-INF/views/error/400.jsp</location>
+	</error-page>
+
+	<error-page>
+		<error-code>403</error-code>
+		<location>/WEB-INF/views/error/403.jsp</location>
+	</error-page>
+
+	<error-page>
+		<error-code>404</error-code>
+		<location>/WEB-INF/views/error/404.jsp</location>
+	</error-page>
+
+	<error-page>
+		<error-code>500</error-code>
+		<location>/WEB-INF/views/error/500.jsp</location>
+	</error-page>
+
+	<filter>
+		<filter-name>CsrfFilter</filter-name>
+		<filter-class>com.demo.filter.CsrfFilter</filter-class>
+	</filter>
+
+	<filter-mapping>
+		<filter-name>CsrfFilter</filter-name>
+		<url-pattern>/*</url-pattern>
+	</filter-mapping>
+
+
+
+</web-app>
